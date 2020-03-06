@@ -10,5 +10,5 @@ Se encarga de hacer una interfaz para crear familias relacionadas o objetos depe
 # Patrones Estructurales
 Consiste en como la clases y los objetos son creados para formar estructuras más grandes. Describe formar de componer objetos para hacer nuevas funcionalidades, usando composición de objetos.
 ## Facade
-Proveer una interfaz unificada para crear una serie de interfaces en un subsitema. El facade define una interfaz de alto nivel que hace los subsistemas más faciles de usar.
+Proveer una interfaz unificada para crear una serie de interfaces en un subsitema. El facade define una interfaz de alto nivel que hace los subsistemas más faciles de usar. Clientes se comunican con los subsistemas mediante el facade 
 ![](https://www.cs.unc.edu/~stotts/GOF/hires/Pictures/facad057.gif)
