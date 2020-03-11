@@ -1,4 +1,5 @@
 ## 14 de Febrero
+# POO(Programación Orientada a Objetos):
 El profe empezó la clase explicando algunas definiciones de programación orientada a objetos haciendo relación con objetos de la vida real como por ejemplo un ferrari negro. Cada objeto tiene sus atributos y sus comportamientos tanto en la vida real como en la programación. Los objetos relacionan entre sí por medio de los métodos. Luego procedió a explicar la definición de paradigma, que básicamente consiste en un estilo de programación para modelar y solucionar problemas.Realizamos una actividad en la que nos asignaron grupos para buscar los tipos fundamentales de paradigma. Entre los principales se encuentran: 
 
 - **Paradigma Funcional:** EL mundo real es modelado por medio de matemáticas y teoría de funciones. Entre los lenguajes de programación se encuentran Lisp, Scheme, etc.
