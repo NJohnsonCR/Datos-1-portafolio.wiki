@@ -22,6 +22,7 @@ Conceptos:
 -**Classes:** Es un molde por ejemplo el molde de un cupcake, el molde no define al cupcake, sino la forma en la que se va a ver, por ejemplo ya que se pueden meter diferentes tipos de mezcla en el molde, solo nos va a ayudar a moldear como se va a lograr ver pero no se puede interactuar con la plantilla.
 
 -**Atributo:** Un atributo es un elemento de daros de la clase, por ejemplo, una clase carro tiene atributos como velocidad máxima o la mayor capacidad de velocidad. Los atributos son variables asociadas a objetos. 
+
 **----------------Siguiente clase--------------------**
 ## CONTINUACION DE LA CLASE PASADA(Clase 4 19/02/2020)
 
