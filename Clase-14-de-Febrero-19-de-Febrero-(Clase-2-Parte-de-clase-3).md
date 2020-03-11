@@ -23,7 +23,7 @@ Conceptos:
 
 -**Atributo:** Un atributo es un elemento de daros de la clase, por ejemplo, una clase carro tiene atributos como velocidad máxima o la mayor capacidad de velocidad. Los atributos son variables asociadas a objetos. 
 
-**----------------Siguiente clase--------------------**
+
 ## CONTINUACION DE LA CLASE PASADA(Clase 4 19/02/2020)
 
 -**Method:** Son operaciones que realizan cambios a los atributos de los objetos. Los métodos definen la interfaz de un objeto, por ejemplo, los pedales de un carro son parte de su interfaz. El carro esconde la complejidad de su motor y solo se puede interactuar con su interfaz. Entonces los métodos son mensajes que se ejecutan en un objeto.
