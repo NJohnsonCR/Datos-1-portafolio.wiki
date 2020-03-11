@@ -1,5 +1,5 @@
 ## 6 de Marzo
-**Se realizó el quiz 2 **
+**Se realizó el quiz 2**
 # Patrones Creacionales 
 Abstracta el proceso de instanciación, lo simplificamos. Tratamos de lograr que el sistema en general sea dependiente de como son creados y compuestos los objetos. Se enfoca de encapsular el conocimiento que el sistema usa con las clases concretas. Oculta el proceso como las instancias se crean.
 ## Singleton
