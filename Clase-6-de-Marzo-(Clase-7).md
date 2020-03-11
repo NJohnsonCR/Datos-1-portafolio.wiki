@@ -25,4 +25,5 @@ El patron nos describe los patrones de comunicación entre clases y objetos. Se 
 ## Observer
 Define la dependencia de uno a muchos, si algo cambia en un objeto de interés todos los listeners u obeservers se dan cuenta del cambio. Se manda una comunicación masiva de cambio de estado, o el observador recibe constantemente preguntas de si hubo algún cambio. Aplica cuando una abstracción contiene dos aspectos, uno dependiente del otro. Este patrón permite comunicaciones masivas. Cuesta que el observador se de cuenta de lo que ocurrió.
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Observer_w_update.svg/500px-Observer_w_update.svg.png)
+
 **Tarea Moral investigar que es un patrón de arquitectura** 
