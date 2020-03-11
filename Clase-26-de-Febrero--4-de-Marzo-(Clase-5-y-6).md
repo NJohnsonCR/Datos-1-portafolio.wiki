@@ -110,7 +110,7 @@ Los patrones se dividen entre propósito y Scope.
 
 Propósito refleja lo que el patrón va a hacer y Scope especifica si el patrón aplica a las clases y los objetos.
 
-Propósitos se dividen en Creacionales, Estructurales y 
+Propósitos se dividen en Creacionales, Estructurales y de comportamiento
 
 
 
