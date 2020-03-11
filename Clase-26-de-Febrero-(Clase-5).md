@@ -112,7 +112,6 @@ Propósito refleja lo que el patrón va a hacer y Scope especifica si el patrón
 
 Propósitos se dividen en Creacionales, Estructurales y 
 
-## kinky nasty ##
 
 
 
