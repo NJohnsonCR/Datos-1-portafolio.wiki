@@ -17,3 +17,6 @@ Una estructura dinámica de datos:
 * El número de nodos no es fija.
 * Una lista puede crecer o disminuir bajo demanda.
 * Cuando una aplicación necesita interactuar con una cantidad indefinida de objetos se necesita usar una linked list.
+
+Un nodo contiene un campo de dato que hace referencia a otro nodo. Esta es la forma en la que los nodos son unido. Cada nodo es compuesto de data y una referencia a otro nodo de la lista. El último nodo de la lista apunta a "null" en la referencia del nodo.
+![](https://sites.google.com/a/espe.edu.ec/programacion-ii/_/rsrc/1462365992585/home/listas-enlazadas/lista1.png)
