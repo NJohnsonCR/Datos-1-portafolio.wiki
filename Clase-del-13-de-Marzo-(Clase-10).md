@@ -11,6 +11,7 @@ int [][] nums = new int[5][4] //El {5}siendo el número de filas y el [4] siendo
 
 # Linked-Lists
 Una estructura lineal de datos donde cada elemento (nodo) es un objeto separado y no es adyacente en la memoria.
+![](https://www.diloentutospc.com/wp-content/uploads/2018/11/recorrido-matriz-derecha-a-izquierda.png)
 
 Una estructura dinámica de datos:
 * El número de nodos no es fija.
