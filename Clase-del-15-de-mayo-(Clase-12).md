@@ -6,7 +6,7 @@ Se realizó un kahoot al inicio de la clase relizando un repaso de la clase ante
 
 ## Listas enlazadas
 
-Durante la clase vimos el código respectivo para los diferentes métodos de la lista enlazada, como el método "Delete first" que se encarga de borrar el primer nodo de la lista, el método "Display list" que imprime en la consola cada elemento de la lista y por último el método "Find" que recibe un valor y recorre la lista hasta encontrar el nodo deseado.
+Durante la clase vimos el código respectivo para los diferentes métodos de la lista enlazada, como el método `Delete first` que se encarga de borrar el primer nodo de la lista, el método `Display list` que imprime en la consola cada elemento de la lista y por último el método "Find" que recibe un valor y recorre la lista hasta encontrar el nodo deseado.
 
 ## Lista Doblemente Finalizada 
 
