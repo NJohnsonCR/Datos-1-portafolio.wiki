@@ -18,5 +18,8 @@ Método para insertar un nodo en la estructura de datos jerárquica, recorre el 
 
 ## Delete
 
-El método es uno de los métodos más complicados de los mencionados anteriormente. 
+El método es uno de los métodos más complicados de los mencionados anteriormente. Hay tres tipos de delete:
+* Eliminar nodo hoja
+* Eliminar un nodo que tiene un hijo
+* Eliminar un nodo que tiene dos hijos
 
