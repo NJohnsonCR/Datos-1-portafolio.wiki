@@ -4,7 +4,7 @@ Se inicio la clase con un kahoot realizando un repaso de los patrones de diseño
 
 # Repaso 
 
-* Se realizó un repaso de programación orientada a objetos, los diferentes paradigmas.
+Se realizó un repaso de programación orientada a objetos, los diferentes paradigmas.
 
 # Estructuras de datos 
 
