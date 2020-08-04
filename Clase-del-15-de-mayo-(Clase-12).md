@@ -15,7 +15,7 @@ Se vio que por medio de agregar una referencia en el último nodo el cual se lla
 
 ## Lista Doblemente Enlazada
 
-Vimos un tipo de lista llamada lista doblemente enlazada la cual tiene como principal característica que se puede recorrer hacia ambos lados, ya que cada nodo cuenta con una referencia ""Next"" y ""Prev"". Y luego vimos varios métodos que habíamos vistos con las listas enlazadas como ""InsertFirst()"", ""Insert()"" el cual es un método para insertar un nodo en cualquier posición. 
+Vimos un tipo de lista llamada lista doblemente enlazada la cual tiene como principal característica que se puede recorrer hacia ambos lados, ya que cada nodo cuenta con una referencia `Next` y `Prev`. Y luego vimos varios métodos que habíamos vistos con las listas enlazadas como `InsertFirst()`, `Insert()` el cual es un método para insertar un nodo en cualquier posición. 
 
 ## Listas Circulares
 
